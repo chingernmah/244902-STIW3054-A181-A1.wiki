@@ -20,8 +20,8 @@ Assignment 1
 https://www.youtube.com/watch?v=jqutYit5aRs
 
 5. JAR File
-  1. https://jsoup.org/download
-  2. https://poi.apache.org/download.html
+ https://jsoup.org/download
+ https://poi.apache.org/download.html
 
 6. References
   -https://www.youtube.com/watch?v=tI1qGwhn_bs
